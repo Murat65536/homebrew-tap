@@ -1,20 +1,20 @@
 class Dcat < Formula
   desc "A 3D model viewer for the terminal"
   homepage "https://github.com/Murat65536/dcat"
-  version "1.8.0"
+  version "1.9.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Murat65536/dcat/releases/download/v1.8.0/dcat-aarch64-apple-darwin.tar.xz"
-      sha256 "0a8d30d3bd0a39d18f09239a0edd1a4dc5db9f9fb03cca795b6dd3f8f5b7ce95"
+      url "https://github.com/Murat65536/dcat/releases/download/v1.9.0/dcat-aarch64-apple-darwin.tar.xz"
+      sha256 "578a58eaf18fbeb673c4a8930a86defff4775023d395cef811fe7247e0177658"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Murat65536/dcat/releases/download/v1.8.0/dcat-x86_64-apple-darwin.tar.xz"
-      sha256 "8120507f7fda93168f99a943e9e618f25cc0a92d04364d262c4dcdf19ee81d5c"
+      url "https://github.com/Murat65536/dcat/releases/download/v1.9.0/dcat-x86_64-apple-darwin.tar.xz"
+      sha256 "9554a76dd141f115afef9a7f6092d03011fd5c55ba0cdb80f3783d33f69a2c9e"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/Murat65536/dcat/releases/download/v1.8.0/dcat-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "e4dc3d733bba3bb77497dd4fb9a18051d9650d31997c25add966d37bb47a5887"
+    url "https://github.com/Murat65536/dcat/releases/download/v1.9.0/dcat-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "a950dfa051b0bc9e5c9b434d5743fd360ed9f406fd9c9ae789becade64bb048f"
   end
   license "Apache-2.0"
 
